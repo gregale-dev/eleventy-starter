@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title | escape }} · Tide notes</title>
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <header>
+    <a href="/" class="brand"><svg aria-hidden="true" width="34" height="22" viewBox="0 0 34 22" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M1 8Q5 2 9 8T17 8T25 8T33 8M1 15Q5 9 9 15T17 15T25 15T33 15"/></svg>Tide notes</a>
+    <a href="/field-guide/">Field guide</a>
+  </header>
+  <main>
+    <p class="label">{{ section | escape }}</p>
+    <h1>{{ title | escape }}</h1>
+    {{ content | safe }}
+  </main>
+  <footer>Coastal notebook <span>Built with Eleventy</span></footer>
+</body>
+</html>
