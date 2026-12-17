@@ -27,7 +27,7 @@ gregale deploy --name "$APP" --source=worktree --no-require-authn --wait
 BASE="https://$APP.gregale.app"
 ```
 
-For deploys from GitHub, put a copy in your own repository and [enable deployment on push](https://gregale.dev/docs/github-follow-push). Each build runs `npm test`. A missing page or stylesheet fails the build.
+For deploys from GitHub, put a copy in your own repository and [enable deployment on push](https://gregale.dev/docs/github-connect-repository). Each build runs `npm test`. A missing page or stylesheet fails the build.
 
 ## Check the deployed site
 
